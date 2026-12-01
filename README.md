@@ -1,6 +1,6 @@
-<!-- TOP WAVE HEADER -->
+<!-- FIXED TOP WAVE HEADER (No special URL characters) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=210&section=header&text=Vishnu%20Bharathi%20S&fontSize=42&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20%26%20Backend%20Software%20Engineer%20%7C%20CSE%20'27&descSize=17&descAlignY=58&descColor=38BDF8" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0284C7&height=200&section=header&text=Vishnu%20Bharathi%20S&fontSize=40&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20and%20Backend%20Software%20Engineer&descSize=16&descAlignY=58&descColor=38BDF8" width="100%" alt="Header Banner" />
 </div>
 
 <!-- ANIMATED ROLE TYPING -->
@@ -90,7 +90,7 @@
 
 <br/>
 
-<!-- VISUAL CONTRIBUTION & ACTIVITY GRAPH -->
+<!-- RELIABLE STREAK + LOCAL SNAKE ANIMATION -->
 <h3 align="center">📊 Contribution Momentum & Activity</h3>
 
 <div align="center">
@@ -98,7 +98,7 @@
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VishnuBharathi11&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=38BDF8&point=F8FAFC&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+  <img src="https://raw.githubusercontent.com/VishnuBharathi11/VishnuBharathi11/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 </div>
 
 <!-- BOTTOM WAVE FOOTER -->
